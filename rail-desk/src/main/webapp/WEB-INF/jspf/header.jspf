@@ -1,0 +1,6 @@
+<%@ page pageEncoding="UTF-8" %>
+<header class="top">
+    <div class="wrap top-inner">
+        <a class="brand" href="${pageContext.request.contextPath}/departures">Железнодорожная касса</a>
+    </div>
+</header>

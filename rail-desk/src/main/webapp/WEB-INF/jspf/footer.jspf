@@ -1,0 +1,2 @@
+<%@ page pageEncoding="UTF-8" %>
+<footer class="wrap footer">Время отправления указано по местному времени.</footer>
